@@ -1,0 +1,5 @@
+Assessment notes
+
+- Health endpoint working
+- Logging configured
+- Ready for authenticated request

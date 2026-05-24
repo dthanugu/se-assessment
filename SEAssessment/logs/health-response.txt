@@ -1,0 +1,3 @@
+Status Code: OK
+
+{"service":"assessment-api","status":"ok"}
